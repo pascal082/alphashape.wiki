@@ -7,12 +7,11 @@ By not providing bespoke functions that apply computational geometry algorithms 
 To try and make finding useful code recipes easier, the different ways `ecoGeometeR` computational geometry functionality can be applied in ecology has been broken into several categories:
 
 ## Niche Modelling
-[Convex hull fundamental niche model](https://github.com/pascal082/alphashape/wiki/Convex-hull-fundamental-niche-model)
+* [Convex hull fundamental niche model](https://github.com/pascal082/alphashape/wiki/Convex-hull-fundamental-niche-model)
 
 ## Range modelling
-Alpha-shape range
-
-AOO and EOO - maybe?
+* Alpha-shape range
+* AOO and EOO - maybe?
 
 ## Spatial network modelling
-Delaunay triangulation network
+* Delaunay triangulation network
