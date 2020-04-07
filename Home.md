@@ -11,6 +11,7 @@ To try and make finding useful code recipes easier, the different ways `ecoGeome
 
 ## Range modelling
 Alpha-shape range
+
 AOO and EOO - maybe?
 
 ## Spatial network modelling
